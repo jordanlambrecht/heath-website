@@ -25,7 +25,7 @@
   "dependencies": {
     "@payloadcms/db-postgres": "^3.52.0",
     "@payloadcms/email-nodemailer": "^3.52.0",
-    "@payloadcms/next": "^3.52.0",
+    "@payloadcms/next": "^3.88.0",
     "@payloadcms/plugin-nested-docs": "^3.52.0",
     "@payloadcms/plugin-redirects": "^3.52.0",
     "@payloadcms/plugin-seo": "^3.52.0",
